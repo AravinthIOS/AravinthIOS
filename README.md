@@ -1,16 +1,50 @@
-## Hi there 👋
+# 👋 Hi, I'm Aravinth
 
-<!--
-**AravinthIOS/AravinthIOS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 AI Automation Engineer | iOS Developer | Backend Developer
 
-Here are some ideas to get you started:
+I build mobile applications, backend APIs, and AI-powered automation systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+### Mobile Development
+- Swift
+- SwiftUI
+- Flutter
+
+### Backend
+- NestJS
+- Python
+- Supabase
+
+### AI & Automation
+- OpenAI API
+- AI Agents
+- GTM Automation
+- HubSpot Automation
+
+### Tools
+- Git
+- GitHub
+- Postman
+
+## 🔨 Currently Building
+
+- AI Automation Tools
+- SaaS Applications
+- Mobile Applications
+- Backend APIs
+
+## 📚 Currently Learning
+
+- NestJS Advanced Architecture
+- AI Agents
+- System Design
+- Cloud Deployment
+
+## 📌 Featured Projects
+
+Coming soon...
+
+## 📫 Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/aravinth-r-ios/
